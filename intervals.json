@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T09:22:56.229432",
+  "generated_at": "2026-11-28T17:43:15.241767",
   "version": "3.83",
   "scan_hours": 72,
   "retention_days": 7,
@@ -1296,6 +1296,86 @@
           "zone": 1,
           "training_load": 0.10638644,
           "decoupling": 100.0
+        }
+      ]
+    },
+    {
+      "activity_id": "i215744756",
+      "date": "2026-11-28",
+      "type": "Ride",
+      "name": "Pedalata pomeridiana",
+      "interval_summary": [
+        "1x 40m2s 181w",
+        "1x 24m2s 300w",
+        "1x 10m42s 7w",
+        "1x 16m56s 304w",
+        "1x 58m4s 119w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "2402s@181w72rpm",
+          "duration_secs": 2402,
+          "avg_power": 181,
+          "max_power": 536,
+          "avg_hr": 127,
+          "max_hr": 157,
+          "avg_cadence": 71.54101,
+          "zone": 2,
+          "training_load": 29.485743,
+          "decoupling": 4.2563577
+        },
+        {
+          "type": "WORK",
+          "label": "1442s@300w84rpm",
+          "duration_secs": 1442,
+          "avg_power": 300,
+          "max_power": 445,
+          "avg_hr": 162,
+          "max_hr": 169,
+          "avg_cadence": 83.81484,
+          "zone": 4,
+          "training_load": 37.061832,
+          "decoupling": 5.1992974
+        },
+        {
+          "type": "WORK",
+          "label": "642s@7w4rpm",
+          "duration_secs": 642,
+          "avg_power": 7,
+          "max_power": 528,
+          "avg_hr": 101,
+          "max_hr": 165,
+          "avg_cadence": 3.5202491,
+          "zone": 1,
+          "training_load": 1.201865,
+          "decoupling": -181.03564
+        },
+        {
+          "type": "WORK",
+          "label": "1016s@304w78rpm",
+          "duration_secs": 1016,
+          "avg_power": 304,
+          "max_power": 554,
+          "avg_hr": 159,
+          "max_hr": 168,
+          "avg_cadence": 77.62697,
+          "zone": 4,
+          "training_load": 26.458778,
+          "decoupling": 8.737707
+        },
+        {
+          "type": "WORK",
+          "label": "3484s@119w53rpm",
+          "duration_secs": 3484,
+          "avg_power": 119,
+          "max_power": 547,
+          "avg_hr": 111,
+          "max_hr": 167,
+          "avg_cadence": 52.59099,
+          "zone": 1,
+          "training_load": 29.439041,
+          "decoupling": -0.6107075
         }
       ]
     }
