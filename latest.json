@@ -16,7 +16,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-11-28T17:43:15.554483",
+    "last_updated": "2026-11-28T22:57:53.159349",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.83"
@@ -287,15 +287,14 @@
         "note": "Compares 7d vs 28d Seiler TID to detect distribution shifts. pi_delta positive = more polarized acutely."
       }
     },
-    "consistency_index": 0.8,
+    "consistency_index": 1.0,
     "consistency_details": {
-      "planned_days": 5,
+      "planned_days": 4,
       "completed_days": 6,
       "matched_days": 4,
       "planned_dates": [
         "2026-11-24",
         "2026-11-25",
-        "2026-11-26",
         "2026-11-27",
         "2026-11-28"
       ],
@@ -358,13 +357,13 @@
     "p_max": 1227,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-11-28T17:43:15.241145",
+    "calculation_timestamp": "2026-11-28T22:57:53.158560",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 10,
       "activities_28d": 47,
-      "planned_workouts_7d": 6,
+      "planned_workouts_7d": 4,
       "ftp_history_days": {
         "indoor": 0,
         "outdoor": 269
