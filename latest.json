@@ -16,7 +16,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-11-29T03:38:58.295612",
+    "last_updated": "2026-11-29T12:40:03.174712",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.83"
@@ -46,29 +46,29 @@
     "priority": 3,
     "signals": {
       "hrv": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 55.0,
-        "delta_pct": null
+        "status": "green",
+        "value": 58.0,
+        "baseline_7d": 55.4,
+        "delta_pct": 4.7
       },
       "rhr": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 46.3,
-        "delta_bpm": null
+        "status": "green",
+        "value": 47,
+        "baseline_7d": 46.4,
+        "delta_bpm": 0.6
       },
       "sleep": {
-        "status": "unavailable",
-        "hours": null,
-        "quality": null
+        "status": "green",
+        "hours": 9.23,
+        "quality": 2
       },
       "acwr": {
         "status": "amber",
         "value": 0.79
       },
       "ri": {
-        "status": "unavailable",
-        "value": null
+        "status": "green",
+        "value": 1.03
       },
       "tsb": {
         "status": "green",
@@ -76,10 +76,10 @@
       }
     },
     "signal_summary": {
-      "green": 1,
+      "green": 5,
       "amber": 1,
       "red": 0,
-      "unavailable": 4
+      "unavailable": 0
     },
     "phase_context": {
       "phase": "Build",
@@ -89,7 +89,7 @@
     },
     "race_week_defers": false,
     "modification": null,
-    "reason": "P3 green light. 1 green, 1 amber (threshold 3), 0 red. Note: 4 signals unavailable \u2014 limited data.",
+    "reason": "P3 green light. 5 green, 1 amber (threshold 3), 0 red.",
     "alarm_refs": []
   },
   "history": {
@@ -169,20 +169,20 @@
     "current_metrics": {
       "weight_kg": 65.0,
       "resting_hr": 47,
-      "hrv": null,
-      "sleep_quality": null,
-      "sleep_hours": null,
-      "sleep_formatted": null
+      "hrv": 58.0,
+      "sleep_quality": 2,
+      "sleep_hours": 9.23,
+      "sleep_formatted": "9h14m"
     }
   },
   "derived_metrics": {
-    "recovery_index": null,
-    "hrv_baseline_7d": 55.0,
-    "rhr_baseline_7d": 46.3,
-    "hrv_baseline_28d": 56.2,
+    "recovery_index": 1.03,
+    "hrv_baseline_7d": 55.4,
+    "rhr_baseline_7d": 46.4,
+    "hrv_baseline_28d": 56.3,
     "rhr_baseline_28d": 46.9,
-    "latest_hrv": null,
-    "latest_rhr": null,
+    "latest_hrv": 58.0,
+    "latest_rhr": 47,
     "acwr": 0.79,
     "acwr_interpretation": "undertraining",
     "monotony": 1.4,
@@ -194,7 +194,7 @@
     "multi_sport_detected": false,
     "strain": 910.0,
     "stress_tolerance": 6.5,
-    "load_recovery_ratio": null,
+    "load_recovery_ratio": 6.3,
     "tss_7d_total": 650.0,
     "tss_28d_total": 3294.0,
     "zone_distribution_7d": {
@@ -328,12 +328,12 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 0.19,
+          "planned_tss_delta": 1.66,
           "hard_sessions_planned": 1,
           "race_proximity": null,
-          "next_week_load": 0.93,
-          "plan_coverage_current_week": 0.2,
-          "plan_coverage_next_week": 1.2
+          "next_week_load": 0.98,
+          "plan_coverage_current_week": 0.4,
+          "plan_coverage_next_week": 1.4
         },
         "data_quality": "good",
         "stream_agreement": null
@@ -366,13 +366,13 @@
     "p_max": 1226,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-11-29T03:38:58.294768",
+    "calculation_timestamp": "2026-11-29T12:40:03.173883",
     "data_quality": {
-      "hrv_data_points": 6,
-      "rhr_data_points": 6,
+      "hrv_data_points": 7,
+      "rhr_data_points": 7,
       "activities_7d": 8,
       "activities_28d": 46,
-      "planned_workouts_7d": 5,
+      "planned_workouts_7d": 6,
       "ftp_history_days": {
         "indoor": 0,
         "outdoor": 270
@@ -894,21 +894,32 @@
     {
       "date": "2026-11-29",
       "weight_kg": null,
-      "resting_hr": null,
-      "hrv_rmssd": null,
+      "resting_hr": 47,
+      "hrv_rmssd": 58.0,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
+      "sleep_hours": 9.23,
+      "sleep_formatted": "9h14m",
+      "sleep_quality": 2,
+      "sleep_score": 83.0,
       "mental_energy": null,
       "fatigue": null,
       "soreness": null,
-      "avg_sleeping_hr": null,
+      "avg_sleeping_hr": 50.0,
       "vo2max": null
     }
   ],
   "planned_workouts": [
+    {
+      "id": 161907846,
+      "date": "2026-11-29",
+      "name": "Endurance 3:15 h",
+      "type": "WORKOUT",
+      "planned_tss": 143,
+      "duration_hours": 3.25,
+      "duration_formatted": "3h15m",
+      "workout_summary": null,
+      "description": "Today is a 3 h 15 min virtual ride with a 10 min warm-up, then 3 h steady at 67% of 315 W, which is about 211 W, and a 5 min cool-down. Keep it genuinely easy, so the work stays aerobic and your legs are fresh for Monday's build.\n\n* Warm-up 5m 55%\n* Warm-up 5m 65%\n* Endurance 3h 67%\n* Cool-down 5m 50%\n\nhttps://app.loadlab.cc/athlete/plan/events/4720"
+    },
     {
       "id": 161619153,
       "date": "2026-11-29",
@@ -987,6 +998,17 @@
       "description": "The slower you ride today, the longer you'll ride tomorrow. (205min. - Intensity: 68%) Workout: 8.5/30273 from icplanner.de\n\n- 60s 42%\n- 60s 52.5%\n- 60s 63%\n- 2m 61%\n\n13x\n- 10m 72%\n- 5m 60%\n\n- 60s 56%\n- 60s 51%\n- 60s 46%\n- 60s 41%\n- 1m 44%"
     },
     {
+      "id": 161849142,
+      "date": "2026-12-06",
+      "name": "IntervalCoach - Fondo e cadenza",
+      "type": "WORKOUT",
+      "planned_tss": 30,
+      "duration_hours": 0.67,
+      "duration_formatted": "40m",
+      "workout_summary": "6m @180W | 3\u00d75m @220W / 5m rec | 4m @172W",
+      "description": "Warmup\n- 6m ramp 45-70% 85rpm\n\nMain Set\n3x\n- Cadenza Alta 100rpm 5m 70% 100rpm\n- Cadenza Bassa 70rpm 5m 70% 70rpm\n\nCooldown\n- 4m ramp 65-45%\n\n\n[Weekly Plan - Build \u00b7 type:enduranceCadence \u00b7 v:1]"
+    },
+    {
       "id": 161580970,
       "date": "2026-12-07",
       "name": "SST: 4 x 3 x (1/2)min.",
@@ -1042,20 +1064,20 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 12,
-    "success": 5,
-    "patternA": 4,
+    "attempted": 14,
+    "success": 6,
+    "patternA": 5,
     "patternB": 1,
     "bail_no_workout_doc": 0,
-    "bail_no_match": 7
+    "bail_no_match": 8
   },
   "weekly_summary": {
     "total_training_hours": 12.42,
     "total_training_formatted": "12h25m",
     "total_tss": 650,
     "activities_count": 8,
-    "avg_hrv": 55.0,
-    "avg_resting_hr": 46.3
+    "avg_hrv": 55.4,
+    "avg_resting_hr": 46.4
   },
   "race_calendar": {
     "next_race": null,
