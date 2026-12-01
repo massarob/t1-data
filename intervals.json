@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:57:04.274970",
+  "generated_at": "2026-12-01T20:48:05.520515",
   "version": "3.83",
   "scan_hours": 72,
   "retention_days": 7,
@@ -1154,6 +1154,120 @@
           "zone": 2,
           "training_load": 69.9602,
           "decoupling": -3.237277
+        }
+      ]
+    },
+    {
+      "activity_id": "i217018003",
+      "date": "2026-12-01",
+      "type": "VirtualRide",
+      "name": "Base: GA1 Pyramid Waves",
+      "interval_summary": [
+        "1x 5m2s 196w",
+        "1x 5m 230w",
+        "1x 38m42s 251w",
+        "1x 47m1s 222w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "302s@196w92rpm",
+          "duration_secs": 302,
+          "avg_power": 196,
+          "max_power": 272,
+          "avg_hr": 110,
+          "max_hr": 116,
+          "avg_cadence": 91.599335,
+          "zone": 2,
+          "training_load": 3.116634,
+          "decoupling": -0.3392997
+        },
+        {
+          "type": "WORK",
+          "label": "300s@230w89rpm",
+          "duration_secs": 300,
+          "avg_power": 230,
+          "max_power": 284,
+          "avg_hr": 120,
+          "max_hr": 123,
+          "avg_cadence": 89.32667,
+          "zone": 2,
+          "training_load": 4.404216,
+          "decoupling": 3.1288402
+        },
+        {
+          "type": "WORK",
+          "label": "2322s@251w86rpm",
+          "duration_secs": 2322,
+          "avg_power": 251,
+          "max_power": 327,
+          "avg_hr": 128,
+          "max_hr": 134,
+          "avg_cadence": 85.569336,
+          "zone": 3,
+          "training_load": 41.28,
+          "decoupling": 2.04633
+        },
+        {
+          "type": "WORK",
+          "label": "2821s@222w80rpm",
+          "duration_secs": 2821,
+          "avg_power": 222,
+          "max_power": 374,
+          "avg_hr": 125,
+          "max_hr": 140,
+          "avg_cadence": 80.08711,
+          "zone": 2,
+          "training_load": 43.984886,
+          "decoupling": 6.6013236
+        }
+      ]
+    },
+    {
+      "activity_id": "i216975714",
+      "date": "2026-12-01",
+      "type": "VirtualRun",
+      "name": "Morning Virtual Run",
+      "interval_summary": [
+        "1x 29m47s 308w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 54,
+          "avg_power": 79,
+          "max_power": 304,
+          "avg_hr": 81,
+          "max_hr": 93,
+          "avg_cadence": 43.296295,
+          "zone": 1,
+          "training_load": 0.07806152,
+          "decoupling": "-Infinity"
+        },
+        {
+          "type": "WORK",
+          "label": "1787s@308w83rpm",
+          "duration_secs": 1787,
+          "avg_power": 308,
+          "max_power": 335,
+          "avg_hr": 116,
+          "max_hr": 126,
+          "avg_cadence": 82.81086,
+          "zone": 4,
+          "training_load": 45.98578,
+          "decoupling": 10.043708
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 79,
+          "avg_power": 142,
+          "max_power": 302,
+          "avg_hr": 121,
+          "max_hr": 125,
+          "avg_cadence": 59.683544,
+          "zone": 1,
+          "training_load": 1.2675394,
+          "decoupling": -6.6103783
         }
       ]
     }
