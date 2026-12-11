@@ -1,57 +1,9 @@
 {
-  "generated_at": "2026-12-10T22:23:13.093872",
+  "generated_at": "2026-12-11T11:42:58.831402",
   "version": "3.83",
   "scan_hours": 72,
   "retention_days": 7,
   "activities": [
-    {
-      "activity_id": "i217904932",
-      "date": "2026-12-03",
-      "type": "VirtualRide",
-      "name": "Endurance 2 h",
-      "interval_summary": [
-        "1x 3m26s 284w"
-      ],
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 630,
-          "avg_power": 261,
-          "max_power": 326,
-          "avg_hr": 121,
-          "max_hr": 137,
-          "avg_cadence": 81.8,
-          "zone": 3,
-          "training_load": 11.903474,
-          "decoupling": 2.882498
-        },
-        {
-          "type": "WORK",
-          "label": "206s@284w80rpm",
-          "duration_secs": 206,
-          "avg_power": 284,
-          "max_power": 326,
-          "avg_hr": 130,
-          "max_hr": 134,
-          "avg_cadence": 80.223305,
-          "zone": 4,
-          "training_load": 4.7171063,
-          "decoupling": 6.027135
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 6407,
-          "avg_power": 257,
-          "max_power": 394,
-          "avg_hr": 132,
-          "max_hr": 145,
-          "avg_cadence": 80.54893,
-          "zone": 3,
-          "training_load": 122.16431,
-          "decoupling": 7.8588524
-        }
-      ]
-    },
     {
       "activity_id": "i218240713",
       "date": "2026-12-04",
