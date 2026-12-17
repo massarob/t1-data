@@ -1,61 +1,9 @@
 {
-  "generated_at": "2026-12-16T23:04:32.385269",
+  "generated_at": "2026-12-17T03:16:42.835828",
   "version": "3.83",
   "scan_hours": 72,
   "retention_days": 7,
   "activities": [
-    {
-      "activity_id": "i220449594",
-      "date": "2026-12-09",
-      "type": "Ride",
-      "name": "Endurance con sprint brevi, mercoled\u00ec",
-      "interval_summary": [
-        "1x 44m43s 188w",
-        "1x 43m7s 214w",
-        "1x 8m59s 110w"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "2683s@188w74rpm",
-          "duration_secs": 2683,
-          "avg_power": 188,
-          "max_power": 812,
-          "avg_hr": 119,
-          "max_hr": 155,
-          "avg_cadence": 73.69142,
-          "zone": 2,
-          "training_load": 36.204136,
-          "decoupling": 0.22008377
-        },
-        {
-          "type": "WORK",
-          "label": "2587s@214w72rpm",
-          "duration_secs": 2587,
-          "avg_power": 214,
-          "max_power": 643,
-          "avg_hr": 125,
-          "max_hr": 151,
-          "avg_cadence": 72.018166,
-          "zone": 2,
-          "training_load": 41.08642,
-          "decoupling": -2.511004
-        },
-        {
-          "type": "WORK",
-          "label": "539s@110w55rpm",
-          "duration_secs": 539,
-          "avg_power": 110,
-          "max_power": 412,
-          "avg_hr": 98,
-          "max_hr": 113,
-          "avg_cadence": 54.658627,
-          "zone": 1,
-          "training_load": 2.6886146,
-          "decoupling": -9.580705
-        }
-      ]
-    },
     {
       "activity_id": "i220949447",
       "date": "2026-12-10",
