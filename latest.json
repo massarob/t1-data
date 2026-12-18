@@ -16,7 +16,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-18T05:47:18.400228",
+    "last_updated": "2026-12-18T12:19:41.349926",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.83"
@@ -317,11 +317,11 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 1.15,
+          "planned_tss_delta": 1.49,
           "hard_sessions_planned": 2,
           "race_proximity": null,
           "next_week_load": 0.81,
-          "plan_coverage_current_week": 0.6,
+          "plan_coverage_current_week": 0.8,
           "plan_coverage_next_week": 1.4
         },
         "data_quality": "good",
@@ -355,7 +355,7 @@
     "p_max": 1226,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-18T05:47:18.399064",
+    "calculation_timestamp": "2026-12-18T12:19:41.349089",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -973,14 +973,25 @@
       "mental_energy": null,
       "fatigue": null,
       "soreness": null,
-      "avg_sleeping_hr": null,
+      "avg_sleeping_hr": 51.0,
       "vo2max": null
     }
   ],
   "planned_workouts": [
     {
-      "id": 167789867,
+      "id": 170385961,
       "date": "2026-12-18",
+      "name": "Endurance 3 ore su Virtual Ride",
+      "type": "WORKOUT",
+      "planned_tss": 144,
+      "duration_hours": 3.0,
+      "duration_formatted": "3h",
+      "workout_summary": null,
+      "description": "Riscaldamento di 10 minuti, poi 2 ore e 45 minuti facili a 68% di 325 W, cio\u00e8 circa 221 W, e defaticamento di 5 minuti. Il device ti mostrer\u00e0 i watt, quindi tieni la pedalata sotto i 221 W per tutto il blocco centrale e non cercare di recuperare il ritmo se il vento virtuale ti scivola via.\n\n* Warm-up 5m 57%\n* Warm-up 5m 67%\n* Endurance 2h45m 70%\n* Cool-down 5m 52%\n\nhttps://app.loadlab.cc/athlete/plan/events/10921"
+    },
+    {
+      "id": 167789867,
+      "date": "2026-12-19",
       "name": "Base: Ramp-Z2",
       "type": "WORKOUT",
       "planned_tss": 116,
@@ -1119,12 +1130,12 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 13,
+    "attempted": 14,
     "success": 10,
     "patternA": 10,
     "patternB": 0,
     "bail_no_workout_doc": 0,
-    "bail_no_match": 3
+    "bail_no_match": 4
   },
   "weekly_summary": {
     "total_training_hours": 13.8,
