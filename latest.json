@@ -16,7 +16,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-20T18:55:06.517400",
+    "last_updated": "2026-12-20T22:12:01.085752",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.83"
@@ -332,9 +332,9 @@
           "planned_tss_delta": 1.46,
           "hard_sessions_planned": 1,
           "race_proximity": null,
-          "next_week_load": 0.81,
+          "next_week_load": 0.89,
           "plan_coverage_current_week": 0.2,
-          "plan_coverage_next_week": 1.4
+          "plan_coverage_next_week": 1.6
         },
         "data_quality": "good",
         "stream_agreement": null
@@ -367,7 +367,7 @@
     "p_max": 1226,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-20T18:55:06.216290",
+    "calculation_timestamp": "2026-12-20T22:12:01.085092",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -1056,8 +1056,19 @@
       "description": "The more even, the better. (295min. - Intensity: 64%) Workout: 9.0/30110 from icplanner.de\n\n- 60s 46% 85rpm\n- 60s 49.2% 85rpm\n- 60s 52.5% 85rpm\n- 60s 55.8% 85rpm\n- 60s 59% 85rpm\n\n14x\n- 15m 60% 85rpm\n- 5m 75% 85rpm\n\n- 5m 60% 85rpm\n- 60s 56% 85rpm\n- 60s 52.8% 85rpm\n- 60s 49.5% 85rpm\n- 60s 46.2% 85rpm\n- 60s 43% 85rpm"
     },
     {
-      "id": 167789871,
+      "id": 171527288,
       "date": "2026-12-21",
+      "name": "2x20",
+      "type": "WORKOUT",
+      "planned_tss": 82,
+      "duration_hours": 1.13,
+      "duration_formatted": "1h8m",
+      "workout_summary": null,
+      "description": "Warmup\n- 10m ramp 40-75%\n\n- 20m 95%\n- 8m 50%\n- 20m 95%\n\nCooldown\n- 10m ramp 75-40%"
+    },
+    {
+      "id": 167789871,
+      "date": "2026-12-22",
       "name": "Base: Z2-Classic",
       "type": "WORKOUT",
       "planned_tss": 97,
@@ -1165,12 +1176,12 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 11,
+    "attempted": 12,
     "success": 9,
     "patternA": 9,
     "patternB": 0,
     "bail_no_workout_doc": 0,
-    "bail_no_match": 2
+    "bail_no_match": 3
   },
   "weekly_summary": {
     "total_training_hours": 15.44,
