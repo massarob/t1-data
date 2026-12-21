@@ -16,7 +16,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-21T17:16:03.359136",
+    "last_updated": "2026-12-21T23:45:10.503543",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.83"
@@ -367,7 +367,7 @@
     "p_max": 1226,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-21T17:16:02.951867",
+    "calculation_timestamp": "2026-12-21T23:45:10.502285",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -1003,7 +1003,7 @@
     },
     {
       "id": 167789871,
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "name": "Base: Z2-Classic",
       "type": "WORKOUT",
       "planned_tss": 97,
@@ -1011,17 +1011,6 @@
       "duration_formatted": "2h25m",
       "workout_summary": "1m @138W | 1m @160W | 1m @182W | 2m @170W | 28\u00d74m @207W / 45s rec | 2m @207W | 1m @166W | 2 \u00d7 1m @148W | 1m @138W | 1m @129W",
       "description": "Consistency is the training stimulus. (145min. - Intensity: 64%) Workout: 9.0/30123 from icplanner.de\n\n- 60s 44% 85rpm\n- 60s 51% 85rpm\n- 60s 58% 85rpm\n- 2m 54% 85rpm\n\n28x\n- 4m 66% 85rpm\n- 45s 53% 85rpm\n\n- 2m 66% 85rpm\n- 60s 53% 85rpm\n- 60s 47% 85rpm\n- 60s 47% 85rpm\n- 60s 44% 85rpm\n- 60s 41% 85rpm"
-    },
-    {
-      "id": 167791006,
-      "date": "2026-12-22",
-      "name": "Base: Fatigue Resistance",
-      "type": "WORKOUT",
-      "planned_tss": 87,
-      "duration_hours": 1.92,
-      "duration_formatted": "1h55m",
-      "workout_summary": "1m @148W | 2 \u00d7 1m @163W | 1m @173W | 1m @182W | 7\u00d74m @204W / 30s rec | 3m30s @204W | 8\u00d73m @220W / 1m rec | 3m @220W | 6\u00d75m @236W / 30s rec | 2m @236W | 1m @163W | 1m @156W | 1m @149W | 1m @142W | 1m @135W",
-      "description": "Zwift calls it boring \u2013 we call it efficient. (115min. - Intensity: 67%) Workout: 9.0/30190 from icplanner.de\n\n- 60s 47% 85rpm\n- 60s 52% 85rpm\n- 60s 52% 85rpm\n- 60s 55% 85rpm\n- 60s 58% 85rpm\n\n7x\n- 4m 65% 85rpm\n- 30s 53% 85rpm\n\n- 210s 65% 85rpm\n\n8x\n- 3m 70% 85rpm\n- 1m 53% 85rpm\n\n- 3m 70% 85rpm\n\n6x\n- 5m 75% 85rpm\n- 30s 53% 85rpm\n\n- 2m 75% 85rpm\n- 60s 52% 85rpm\n- 60s 49.8% 85rpm\n- 60s 47.5% 85rpm\n- 60s 45.2% 85rpm\n- 60s 43% 85rpm"
     },
     {
       "id": 167789872,
@@ -1033,6 +1022,17 @@
       "duration_formatted": "1h55m",
       "workout_summary": "1m @138W | 1m @168W | 1m @198W | 30s @229W | 30s @163W | 1m @198W | 6\u00d75m @195W / 30s rec | 2m @195W | 8\u00d73m @226W / 1m rec | 3m @226W | 6\u00d74m @195W / 1m rec | 5m @195W | 1m @173W | 1m @149W | 1m @126W | 2m @132W",
       "description": "Slow and steady wins the form curve. (115min. - Intensity: 63%) Workout: 9.0/30144 from icplanner.de\n\n- 60s 44% 85rpm\n- 60s 53.5% 85rpm\n- 60s 63% 85rpm\n- 30s 73% 85rpm\n- 30s 52% 85rpm\n- 1m 63% 85rpm\n\n6x\n- 5m 62% 85rpm\n- 30s 53% 85rpm\n\n- 2m 62% 85rpm\n\n8x\n- 3m 72% 85rpm\n- 1m 53% 85rpm\n\n- 3m 72% 85rpm\n\n6x\n- 4m 62% 85rpm\n- 1m 53% 85rpm\n\n- 5m 62% 85rpm\n- 60s 55% 85rpm\n- 60s 47.5% 85rpm\n- 60s 40% 85rpm\n- 2m 42% 85rpm"
+    },
+    {
+      "id": 167791006,
+      "date": "2026-12-23",
+      "name": "Base: Fatigue Resistance",
+      "type": "WORKOUT",
+      "planned_tss": 87,
+      "duration_hours": 1.92,
+      "duration_formatted": "1h55m",
+      "workout_summary": "1m @148W | 2 \u00d7 1m @163W | 1m @173W | 1m @182W | 7\u00d74m @204W / 30s rec | 3m30s @204W | 8\u00d73m @220W / 1m rec | 3m @220W | 6\u00d75m @236W / 30s rec | 2m @236W | 1m @163W | 1m @156W | 1m @149W | 1m @142W | 1m @135W",
+      "description": "Zwift calls it boring \u2013 we call it efficient. (115min. - Intensity: 67%) Workout: 9.0/30190 from icplanner.de\n\n- 60s 47% 85rpm\n- 60s 52% 85rpm\n- 60s 52% 85rpm\n- 60s 55% 85rpm\n- 60s 58% 85rpm\n\n7x\n- 4m 65% 85rpm\n- 30s 53% 85rpm\n\n- 210s 65% 85rpm\n\n8x\n- 3m 70% 85rpm\n- 1m 53% 85rpm\n\n- 3m 70% 85rpm\n\n6x\n- 5m 75% 85rpm\n- 30s 53% 85rpm\n\n- 2m 75% 85rpm\n- 60s 52% 85rpm\n- 60s 49.8% 85rpm\n- 60s 47.5% 85rpm\n- 60s 45.2% 85rpm\n- 60s 43% 85rpm"
     },
     {
       "id": 167789873,
