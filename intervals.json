@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:44:20.490922",
+  "generated_at": "2026-12-21T17:16:02.952327",
   "version": "3.83",
   "scan_hours": 72,
   "retention_days": 7,
@@ -2164,6 +2164,58 @@
           "zone": 3,
           "training_load": 2.7287724,
           "decoupling": -2.8692193
+        }
+      ]
+    },
+    {
+      "activity_id": "i225909288",
+      "date": "2026-12-21",
+      "type": "Ride",
+      "name": "Pedalata pomeridiana",
+      "interval_summary": [
+        "1x 21m34s 217w",
+        "1x 26m35s 344w",
+        "1x 57m31s 126w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "1294s@217w76rpm",
+          "duration_secs": 1294,
+          "avg_power": 217,
+          "max_power": 613,
+          "avg_hr": 125,
+          "max_hr": 156,
+          "avg_cadence": 75.6876,
+          "zone": 2,
+          "training_load": 20.559336,
+          "decoupling": -6.3006716
+        },
+        {
+          "type": "WORK",
+          "label": "1595s@344w78rpm",
+          "duration_secs": 1595,
+          "avg_power": 344,
+          "max_power": 503,
+          "avg_hr": 168,
+          "max_hr": 179,
+          "avg_cadence": 77.589195,
+          "zone": 5,
+          "training_load": 53.663425,
+          "decoupling": 7.518726
+        },
+        {
+          "type": "WORK",
+          "label": "3451s@126w44rpm",
+          "duration_secs": 3451,
+          "avg_power": 126,
+          "max_power": 554,
+          "avg_hr": 115,
+          "max_hr": 175,
+          "avg_cadence": 44.298466,
+          "zone": 1,
+          "training_load": 35.888435,
+          "decoupling": -1.8019273
         }
       ]
     }
