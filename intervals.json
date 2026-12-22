@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:58:29.278277",
+  "generated_at": "2026-12-22T19:09:14.242697",
   "version": "3.83",
   "scan_hours": 72,
   "retention_days": 7,
@@ -1992,6 +1992,67 @@
           "zone": 1,
           "training_load": 35.888435,
           "decoupling": -1.8019273
+        }
+      ]
+    },
+    {
+      "activity_id": "i226444323",
+      "date": "2026-12-22",
+      "type": "Ride",
+      "name": "Lunch Ride",
+      "interval_summary": [
+        "1x 37m21s 190w",
+        "1x 14m8s 342w",
+        "1x 1h32m 169w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "2241s@190w71rpm",
+          "duration_secs": 2241,
+          "avg_power": 190,
+          "max_power": 530,
+          "avg_hr": 119,
+          "max_hr": 149,
+          "avg_cadence": 70.72439,
+          "zone": 2,
+          "training_load": 28.950123,
+          "decoupling": -4.2692122
+        },
+        {
+          "type": "WORK",
+          "label": "848s@342w80rpm",
+          "duration_secs": 848,
+          "avg_power": 342,
+          "max_power": 475,
+          "avg_hr": 165,
+          "max_hr": 174,
+          "avg_cadence": 79.6875,
+          "zone": 5,
+          "training_load": 28.092419,
+          "decoupling": 9.012216
+        },
+        {
+          "type": "WORK",
+          "label": "5558s@169w57rpm",
+          "duration_secs": 5558,
+          "avg_power": 169,
+          "max_power": 502,
+          "avg_hr": 121,
+          "max_hr": 170,
+          "avg_cadence": 56.580246,
+          "zone": 1,
+          "training_load": 81.142456,
+          "decoupling": 4.627321
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_power": 111,
+          "max_power": 111,
+          "avg_hr": 99,
+          "max_hr": 99,
+          "zone": 1
         }
       ]
     }
