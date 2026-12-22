@@ -16,7 +16,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-22T19:09:14.367087",
+    "last_updated": "2026-12-22T23:51:05.975775",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.83"
@@ -322,11 +322,11 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 0.94,
+          "planned_tss_delta": 1.04,
           "hard_sessions_planned": 6,
           "race_proximity": null,
           "next_week_load": 0.22,
-          "plan_coverage_current_week": 1.4,
+          "plan_coverage_current_week": 1.6,
           "plan_coverage_next_week": 0.6
         },
         "data_quality": "good",
@@ -360,7 +360,7 @@
     "p_max": 1226,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-22T19:09:14.242115",
+    "calculation_timestamp": "2026-12-22T23:51:05.974869",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -904,8 +904,19 @@
   ],
   "planned_workouts": [
     {
-      "id": 167789871,
+      "id": 172531041,
       "date": "2026-12-23",
+      "name": "2x20",
+      "type": "WORKOUT",
+      "planned_tss": 83,
+      "duration_hours": 1.17,
+      "duration_formatted": "1h10m",
+      "workout_summary": null,
+      "description": "Warmup\n- 10m ramp 40-75%\n\n- 20m 95%\n- 10m 50%\n- 20m 95%\n\nCooldown\n- 10m ramp 75-40%"
+    },
+    {
+      "id": 167789871,
+      "date": "2026-12-24",
       "name": "Base: Z2-Classic",
       "type": "WORKOUT",
       "planned_tss": 97,
@@ -916,7 +927,7 @@
     },
     {
       "id": 167789872,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "name": "Base: Zone Sandwich",
       "type": "WORKOUT",
       "planned_tss": 76,
@@ -924,17 +935,6 @@
       "duration_formatted": "1h55m",
       "workout_summary": "1m @138W | 1m @168W | 1m @198W | 30s @229W | 30s @163W | 1m @198W | 6\u00d75m @195W / 30s rec | 2m @195W | 8\u00d73m @226W / 1m rec | 3m @226W | 6\u00d74m @195W / 1m rec | 5m @195W | 1m @173W | 1m @149W | 1m @126W | 2m @132W",
       "description": "Slow and steady wins the form curve. (115min. - Intensity: 63%) Workout: 9.0/30144 from icplanner.de\n\n- 60s 44% 85rpm\n- 60s 53.5% 85rpm\n- 60s 63% 85rpm\n- 30s 73% 85rpm\n- 30s 52% 85rpm\n- 1m 63% 85rpm\n\n6x\n- 5m 62% 85rpm\n- 30s 53% 85rpm\n\n- 2m 62% 85rpm\n\n8x\n- 3m 72% 85rpm\n- 1m 53% 85rpm\n\n- 3m 72% 85rpm\n\n6x\n- 4m 62% 85rpm\n- 1m 53% 85rpm\n\n- 5m 62% 85rpm\n- 60s 55% 85rpm\n- 60s 47.5% 85rpm\n- 60s 40% 85rpm\n- 2m 42% 85rpm"
-    },
-    {
-      "id": 167791006,
-      "date": "2026-12-23",
-      "name": "Base: Fatigue Resistance",
-      "type": "WORKOUT",
-      "planned_tss": 87,
-      "duration_hours": 1.92,
-      "duration_formatted": "1h55m",
-      "workout_summary": "1m @148W | 2 \u00d7 1m @163W | 1m @173W | 1m @182W | 7\u00d74m @204W / 30s rec | 3m30s @204W | 8\u00d73m @220W / 1m rec | 3m @220W | 6\u00d75m @236W / 30s rec | 2m @236W | 1m @163W | 1m @156W | 1m @149W | 1m @142W | 1m @135W",
-      "description": "Zwift calls it boring \u2013 we call it efficient. (115min. - Intensity: 67%) Workout: 9.0/30190 from icplanner.de\n\n- 60s 47% 85rpm\n- 60s 52% 85rpm\n- 60s 52% 85rpm\n- 60s 55% 85rpm\n- 60s 58% 85rpm\n\n7x\n- 4m 65% 85rpm\n- 30s 53% 85rpm\n\n- 210s 65% 85rpm\n\n8x\n- 3m 70% 85rpm\n- 1m 53% 85rpm\n\n- 3m 70% 85rpm\n\n6x\n- 5m 75% 85rpm\n- 30s 53% 85rpm\n\n- 2m 75% 85rpm\n- 60s 52% 85rpm\n- 60s 49.8% 85rpm\n- 60s 47.5% 85rpm\n- 60s 45.2% 85rpm\n- 60s 43% 85rpm"
     },
     {
       "id": 167789873,
@@ -946,6 +946,17 @@
       "duration_formatted": "1h55m",
       "workout_summary": null,
       "description": "The slower you ride today, the longer you'll ride tomorrow. (115min. - Intensity: 65%) Workout: 9.0/30236 from icplanner.de\n\n- 60s 46% 85rpm\n- 60s 52.5% 85rpm\n- 60s 59% 85rpm\n- 30s 67% 85rpm\n- 30s 56% 85rpm\n- 1m 59% 85rpm\n- 10m 68% 85rpm\n- 10m 67% 85rpm\n- 10m 63% 85rpm\n- 10m 60% 85rpm\n- 10m 64% 85rpm\n- 10m 64% 85rpm\n- 10m 70% 85rpm\n- 10m 74% 85rpm\n- 10m 64% 85rpm\n- 10m 62% 85rpm\n- 5m 67% 85rpm\n- 60s 53% 85rpm\n- 60s 48.3% 85rpm\n- 60s 43.7% 85rpm\n- 60s 39% 85rpm\n- 1m 41% 85rpm"
+    },
+    {
+      "id": 167791006,
+      "date": "2026-12-24",
+      "name": "Base: Fatigue Resistance",
+      "type": "WORKOUT",
+      "planned_tss": 87,
+      "duration_hours": 1.92,
+      "duration_formatted": "1h55m",
+      "workout_summary": "1m @148W | 2 \u00d7 1m @163W | 1m @173W | 1m @182W | 7\u00d74m @204W / 30s rec | 3m30s @204W | 8\u00d73m @220W / 1m rec | 3m @220W | 6\u00d75m @236W / 30s rec | 2m @236W | 1m @163W | 1m @156W | 1m @149W | 1m @142W | 1m @135W",
+      "description": "Zwift calls it boring \u2013 we call it efficient. (115min. - Intensity: 67%) Workout: 9.0/30190 from icplanner.de\n\n- 60s 47% 85rpm\n- 60s 52% 85rpm\n- 60s 52% 85rpm\n- 60s 55% 85rpm\n- 60s 58% 85rpm\n\n7x\n- 4m 65% 85rpm\n- 30s 53% 85rpm\n\n- 210s 65% 85rpm\n\n8x\n- 3m 70% 85rpm\n- 1m 53% 85rpm\n\n- 3m 70% 85rpm\n\n6x\n- 5m 75% 85rpm\n- 30s 53% 85rpm\n\n- 2m 75% 85rpm\n- 60s 52% 85rpm\n- 60s 49.8% 85rpm\n- 60s 47.5% 85rpm\n- 60s 45.2% 85rpm\n- 60s 43% 85rpm"
     },
     {
       "id": 167789874,
@@ -1014,12 +1025,12 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 10,
+    "attempted": 11,
     "success": 8,
     "patternA": 8,
     "patternB": 0,
     "bail_no_workout_doc": 0,
-    "bail_no_match": 2
+    "bail_no_match": 3
   },
   "weekly_summary": {
     "total_training_hours": 13.88,
