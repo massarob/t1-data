@@ -1,57 +1,9 @@
 {
-  "generated_at": "2026-12-24T23:42:57.963638",
+  "generated_at": "2026-12-25T03:25:41.674157",
   "version": "3.83",
   "scan_hours": 72,
   "retention_days": 7,
   "activities": [
-    {
-      "activity_id": "i224109631",
-      "date": "2026-12-17",
-      "type": "VirtualRide",
-      "name": "Biketerra - End 1700kJ",
-      "interval_summary": [
-        "1x 14m55s 313w"
-      ],
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 3644,
-          "avg_power": 245,
-          "max_power": 344,
-          "avg_hr": 130,
-          "max_hr": 146,
-          "avg_cadence": 87.92344,
-          "zone": 3,
-          "training_load": 62.724747,
-          "decoupling": -3.3837647
-        },
-        {
-          "type": "WORK",
-          "label": "895s@313w73rpm",
-          "duration_secs": 895,
-          "avg_power": 313,
-          "max_power": 380,
-          "avg_hr": 154,
-          "max_hr": 170,
-          "avg_cadence": 73.32067,
-          "zone": 4,
-          "training_load": 24.546417,
-          "decoupling": 2.8770123
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 2067,
-          "avg_power": 268,
-          "max_power": 353,
-          "avg_hr": 147,
-          "max_hr": 168,
-          "avg_cadence": 88.680695,
-          "zone": 3,
-          "training_load": 43.126297,
-          "decoupling": 2.4949775
-        }
-      ]
-    },
     {
       "activity_id": "i224548688",
       "date": "2026-12-18",
