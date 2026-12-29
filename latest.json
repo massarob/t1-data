@@ -16,7 +16,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-29T17:51:50.660564",
+    "last_updated": "2026-12-29T23:17:51.323898",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.83"
@@ -336,12 +336,12 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 0.57,
-          "hard_sessions_planned": 3,
+          "planned_tss_delta": 0.86,
+          "hard_sessions_planned": 5,
           "race_proximity": null,
-          "next_week_load": 0.13,
-          "plan_coverage_current_week": 1.0,
-          "plan_coverage_next_week": 0.2
+          "next_week_load": 0.87,
+          "plan_coverage_current_week": 1.2,
+          "plan_coverage_next_week": 1.4
         },
         "data_quality": "good",
         "stream_agreement": null
@@ -374,7 +374,7 @@
     "p_max": 1226,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-29T17:51:50.512656",
+    "calculation_timestamp": "2026-12-29T23:17:51.322746",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -974,68 +974,142 @@
       "description": "Warmup\n- 13m ramp 40-75%\n\n- 30m 95%\n- 10m 50%\n- 22m 95%\n- 10m 50%\n- 15m 95%\n\nCooldown\n- 60m 50%"
     },
     {
-      "id": 168423385,
+      "id": 175509460,
       "date": "2026-12-30",
-      "name": "Base: Block Transitions",
+      "name": "Endurance with Sprints 8\u00d715 s",
       "type": "WORKOUT",
-      "planned_tss": 73,
-      "duration_hours": 1.92,
-      "duration_formatted": "1h55m",
-      "workout_summary": "1m @135W | 1m @168W | 1m @201W | 30s @226W | 30s @166W | 1m @201W | 5\u00d710m @189W / 10m rec | 5m @189W | 1m @166W | 1m @154W | 1m @141W | 1m @129W | 1m @138W",
-      "description": "Roll easy in the GA1 zone \u2013 foundation is everything. (115min. - Intensity: 62%) Workout: 9.0/30075 from icplanner.de\n\n- 60s 43% 85rpm\n- 60s 53.5% 85rpm\n- 60s 64% 85rpm\n- 30s 72% 85rpm\n- 30s 53% 85rpm\n- 1m 64% 85rpm\n\n5x\n- 10m 60% 85rpm\n- 10m 65% 85rpm\n\n- 5m 60% 85rpm\n- 60s 53% 85rpm\n- 60s 49% 85rpm\n- 60s 45% 85rpm\n- 60s 41% 85rpm\n- 1m 44% 85rpm"
+      "planned_tss": 109,
+      "duration_hours": 2.0,
+      "duration_formatted": "2h",
+      "workout_summary": "5m @173W | 5m @204W | 7\u00d715s @702W / 4m rec | 15s @702W | 1h15m @207W | 5m @157W",
+      "description": "Warm-up 10 min\nSprints: 8\u00d715 s at 223% (early)\n75 min easy at 66%\nCool-down 5 min\n\n* Warm-up 5m 55%\n* Warm-up 5m 65%\n\n7x\n* Sprint 15s 223% 110rpm\n* Recover 4m 68%\n\n* Sprint 15s 223% 110rpm\n* Endurance 1h15m 66%\n* Cool-down 5m 50%\n\nhttps://app.loadlab.cc/athlete/plan/events/15672"
     },
     {
-      "id": 168990996,
-      "date": "2026-12-30",
-      "name": "Base: Ramp-Z2",
-      "type": "WORKOUT",
-      "planned_tss": 73,
-      "duration_hours": 1.67,
-      "duration_formatted": "1h40m",
-      "workout_summary": null,
-      "description": "Two hours watching the world go by \u2013 systematically. (100min. - Intensity: 66%) Workout: 9.0/30166 from icplanner.de\n\n- 60s 45% 85rpm\n- 60s 52% 85rpm\n- 60s 59% 85rpm\n- 30s 69% 85rpm\n- 30s 53% 85rpm\n- 1m 59% 85rpm\n- 10m 60% 85rpm\n- 10m 65% 85rpm\n- 10m 70% 85rpm\n- 10m 75% 85rpm\n- 10m 60% 85rpm\n- 10m 60% 85rpm\n- 10m 65% 85rpm\n- 10m 70% 85rpm\n- 10m 75% 85rpm\n- 60s 57% 85rpm\n- 60s 52% 85rpm\n- 60s 47% 85rpm\n- 60s 42% 85rpm\n- 1m 44% 85rpm"
-    },
-    {
-      "id": 169466761,
+      "id": 175509462,
       "date": "2026-12-31",
-      "name": "Base: Variation",
+      "name": "Sprints 8\u00d715 s",
       "type": "WORKOUT",
-      "planned_tss": 73,
-      "duration_hours": 1.92,
-      "duration_formatted": "1h55m",
-      "workout_summary": "1m @141W | 1m @170W | 1m @198W | 30s @229W | 30s @157W | 1m @198W | 10m @204W | 2\u00d710m @201W / 10m rec | 10m @192W | 10m @198W | 2 \u00d7 10m @195W | 10m @198W | 5m @195W | 1m @163W | 1m @148W | 1m @134W | 1m @119W | 1m @129W",
-      "description": "Foundation is unspectacular, but it supports everything. (115min. - Intensity: 62%) Workout: 9.0/30006 from icplanner.de\n\n- 60s 45% 85rpm\n- 60s 54% 85rpm\n- 60s 63% 85rpm\n- 30s 73% 85rpm\n- 30s 50% 85rpm\n- 1m 63% 85rpm\n- 10m 65% 85rpm\n\n2x\n- 10m 64% 85rpm\n- 10m 62% 85rpm\n\n- 10m 61% 85rpm\n- 10m 63% 85rpm\n- 10m 62% 85rpm\n- 10m 62% 85rpm\n- 10m 63% 85rpm\n- 5m 62% 85rpm\n- 60s 52% 85rpm\n- 60s 47.3% 85rpm\n- 60s 42.7% 85rpm\n- 60s 38% 85rpm\n- 1m 41% 85rpm"
+      "planned_tss": 63,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": "5m @173W | 5m @204W | 7\u00d715s @702W / 4m rec | 15s @702W | 15m @182W | 5m @157W",
+      "description": "Warm-up 10 min\nSprints: 8\u00d715 s at 223%\n15 min easy at 58%\nCool-down 5 min\n\n* Warm-up 5m 55%\n* Warm-up 5m 65%\n\n7x\n* Sprint 15s 223% 110rpm\n* Recover 4m 68%\n\n* Sprint 15s 223% 110rpm\n* Endurance 15m 58%\n* Cool-down 5m 50%\n\nhttps://app.loadlab.cc/athlete/plan/events/15673"
     },
     {
-      "id": 174416061,
+      "id": 175507854,
       "date": "2027-01-01",
-      "name": "IntervalCoach - Fondo aerobico",
+      "name": "IntervalCoach - Fondo progressivo",
       "type": "WORKOUT",
-      "planned_tss": 98,
+      "planned_tss": 109,
       "duration_hours": 2.0,
       "duration_formatted": "2h",
       "workout_summary": null,
-      "description": "Warmup\n- 15m ramp 147-213w 85rpm\n\nMain Set\n- Ambientamento 85rpm 14m 213-229w 85rpm\n- Costante 88rpm 81m 229w 88rpm\n\nCooldown\n- 10m ramp 213-147w\n\n[Weekly Plan - Build \u00b7 type:longAerobic \u00b7 v:1]\n\n[Watts @ FTP 327]"
+      "description": "Warmup\n- 15m ramp 147-213w 85rpm\n\nMain Set\n- Basso 85rpm 32m 239w 85rpm\n- Intermedio 88rpm 32m 242w 88rpm\n- Alto 90rpm 31m 245w 90rpm\n\nCooldown\n- 10m ramp 213-147w\n\n[Weekly Plan - Build \u00b7 type:enduranceProgressive \u00b7 v:1]\n\n[Watts @ FTP 327]"
     },
     {
-      "id": 175345861,
-      "date": "2027-01-05",
-      "name": "IntervalCoach - Ramp Test",
+      "id": 175509465,
+      "date": "2027-01-02",
+      "name": "Endurance with Sprints 8\u00d715 s",
       "type": "WORKOUT",
-      "planned_tss": 130,
-      "duration_hours": 0.83,
-      "duration_formatted": "50m",
+      "planned_tss": 111,
+      "duration_hours": 2.0,
+      "duration_formatted": "2h",
+      "workout_summary": "5m @173W | 5m @204W | 7\u00d715s @702W / 4m rec | 15s @702W | 1h15m @211W | 5m @157W",
+      "description": "Warm-up 10 min\nSprints: 8\u00d715 s at 223% (early)\n75 min easy at 67%\nCool-down 5 min\n\n* Warm-up 5m 55%\n* Warm-up 5m 65%\n\n7x\n* Sprint 15s 223% 110rpm\n* Recover 4m 68%\n\n* Sprint 15s 223% 110rpm\n* Endurance 1h15m 67%\n* Cool-down 5m 50%\n\nhttps://app.loadlab.cc/athlete/plan/events/15674"
+    },
+    {
+      "id": 175509468,
+      "date": "2027-01-03",
+      "name": "Endurance with Sprints 8\u00d715 s",
+      "type": "WORKOUT",
+      "planned_tss": 163,
+      "duration_hours": 3.0,
+      "duration_formatted": "3h",
+      "workout_summary": "5m @173W | 5m @204W | 7\u00d715s @702W / 4m rec | 15s @702W | 2h15m @217W | 5m @157W",
+      "description": "Warm-up 10 min\nSprints: 8\u00d715 s at 223% (early)\n2:15 h easy at 69%\nCool-down 5 min\n\n* Warm-up 5m 55%\n* Warm-up 5m 65%\n\n7x\n* Sprint 15s 223% 110rpm\n* Recover 4m 68%\n\n* Sprint 15s 223% 110rpm\n* Endurance 2h15m 69%\n* Cool-down 5m 50%\n\nhttps://app.loadlab.cc/athlete/plan/events/15675"
+    },
+    {
+      "id": 175509469,
+      "date": "2027-01-04",
+      "name": "Endurance 2 h",
+      "type": "WORKOUT",
+      "planned_tss": 94,
+      "duration_hours": 2.0,
+      "duration_formatted": "2h",
       "workout_summary": null,
-      "description": "Warmup\n- 9m ramp 147-245w 85rpm\n\nMain Set\n- Scalino 52% 90rpm 1m 170w 90rpm\n- Scalino 58% 90rpm 1m 190w 90rpm\n- Scalino 64% 90rpm 1m 209w 90rpm\n- Scalino 70% 90rpm 1m 229w 90rpm\n- Scalino 76% 90rpm 1m 249w 90rpm\n- Scalino 82% 90rpm 1m 268w 90rpm\n- Scalino 88% 90rpm 1m 288w 90rpm\n- Scalino 94% 90rpm 1m 307w 90rpm\n- Scalino 100% 90rpm 1m 327w 90rpm\n- Scalino 106% 90rpm 1m 347w 90rpm\n- Scalino 112% 90rpm 1m 366w 90rpm\n- Scalino 118% 90rpm 1m 386w 90rpm\n- Scalino 124% 90rpm 1m 405w 90rpm\n- Scalino 130% 90rpm 1m 425w 90rpm\n- Scalino 136% 90rpm 1m 445w 90rpm\n- Scalino 142% 90rpm 1m 464w 90rpm\n- Scalino 148% 90rpm 1m 484w 90rpm\n- Scalino 154% 90rpm 1m 504w 90rpm\n- Scalino 160% 90rpm 1m 523w 90rpm\n- Scalino 166% 90rpm 1m 543w 90rpm\n- Scalino 172% 90rpm 1m 562w 90rpm\n- Scalino 178% 90rpm 1m 582w 90rpm\n- Scalino 184% 90rpm 1m 602w 90rpm\n- Scalino 190% 90rpm 1m 621w 90rpm\n- Scalino 196% 90rpm 1m 641w 90rpm\n- Pedalata Leggera 85rpm 10m 147-180w 85rpm\n\nCooldown\n- 6m ramp 213-147w\n\n[Weekly Plan - Build \u00b7 type:rampTest \u00b7 v:1]\n\n[Watts @ FTP 327]"
+      "description": "Warm-up 10 min\n1:45 h easy at 70%\nCool-down 5 min\n\n* Warm-up 5m 55%\n* Warm-up 5m 65%\n* Endurance 1h45m 70%\n* Cool-down 5m 50%\n\nhttps://app.loadlab.cc/athlete/plan/events/15676"
+    },
+    {
+      "id": 175509471,
+      "date": "2027-01-05",
+      "name": "Endurance 2 h",
+      "type": "WORKOUT",
+      "planned_tss": 94,
+      "duration_hours": 2.0,
+      "duration_formatted": "2h",
+      "workout_summary": null,
+      "description": "Warm-up 10 min\n1:45 h easy at 70%\nCool-down 5 min\n\n* Warm-up 5m 55%\n* Warm-up 5m 65%\n* Endurance 1h45m 70%\n* Cool-down 5m 50%\n\nhttps://app.loadlab.cc/athlete/plan/events/15677"
+    },
+    {
+      "id": 175509472,
+      "date": "2027-01-06",
+      "name": "Endurance with Sprints 8\u00d715 s",
+      "type": "WORKOUT",
+      "planned_tss": 113,
+      "duration_hours": 2.0,
+      "duration_formatted": "2h",
+      "workout_summary": "5m @173W | 5m @204W | 37m30s @214W | 7\u00d715s @702W / 4m rec | 15s @702W | 37m30s @214W | 5m @157W"
+    },
+    {
+      "id": 175509475,
+      "date": "2027-01-07",
+      "name": "Endurance 2 h",
+      "type": "WORKOUT",
+      "planned_tss": 97,
+      "duration_hours": 2.0,
+      "duration_formatted": "2h",
+      "workout_summary": null,
+      "description_preview": "Warm-up 10 min\n1:45 h easy at 71%\nCool-down 5 min"
+    },
+    {
+      "id": 175509478,
+      "date": "2027-01-08",
+      "name": "Endurance with Sprints 8\u00d715 s",
+      "type": "WORKOUT",
+      "planned_tss": 170,
+      "duration_hours": 3.0,
+      "duration_formatted": "3h",
+      "workout_summary": "5m @173W | 5m @204W | 7\u00d715s @702W / 4m rec | 15s @702W | 2h15m @226W | 5m @157W"
+    },
+    {
+      "id": 175509481,
+      "date": "2027-01-09",
+      "name": "Endurance with VO2max 3\u00d72:30",
+      "type": "WORKOUT",
+      "planned_tss": 71,
+      "duration_hours": 1.25,
+      "duration_formatted": "1h15m",
+      "workout_summary": "5m @173W | 5m @204W | 24m @204W | 2\u00d72m30s @371W / 2m30s rec | 2m30s @371W | 23m30s @204W | 5m @157W"
+    },
+    {
+      "id": 175509484,
+      "date": "2027-01-10",
+      "name": "Endurance 4:30 h",
+      "type": "WORKOUT",
+      "planned_tss": 210,
+      "duration_hours": 4.5,
+      "duration_formatted": "4h30m",
+      "workout_summary": null,
+      "description_preview": "Warm-up 10 min\n4:15 h easy at 69%\nCool-down 5 min"
     }
   ],
   "workout_summary_stats": {
-    "attempted": 6,
-    "success": 2,
-    "patternA": 2,
+    "attempted": 13,
+    "success": 7,
+    "patternA": 7,
     "patternB": 0,
     "bail_no_workout_doc": 0,
-    "bail_no_match": 4
+    "bail_no_match": 6
   },
   "weekly_summary": {
     "total_training_hours": 16.94,
