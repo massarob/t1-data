@@ -8,20 +8,38 @@
     "readiness_decision_note": "The 'readiness_decision' block contains a pre-computed go/modify/skip recommendation with priority level (P0=safety, P1=overload, P2=fatigue, P3=green), individual signal statuses, phase-adjusted thresholds, and structured modification guidance. Use this as the baseline for pre-workout recommendations. Override with explanation in the coach note if the AI's contextual judgment disagrees.",
     "zone_preference": "default (power preferred, HR fallback)",
     "quick_stats": {
-      "total_training_hours": 14.86,
-      "total_training_formatted": "14h51m",
-      "total_activities": 9,
-      "total_tss": 1022
+      "total_training_hours": 17.3,
+      "total_training_formatted": "17h18m",
+      "total_activities": 15,
+      "total_tss": 1243
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-31T14:51:01.304514",
+    "last_updated": "2026-12-31T21:15:46.885296",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.83"
   },
   "alerts": [
+    {
+      "metric": "monotony",
+      "value": 3.62,
+      "severity": "alarm",
+      "threshold": 2.5,
+      "context": "Monotony 3.62 \u2265 2.5. Overuse risk elevated. Vary training load.",
+      "persistence_days": null,
+      "tier": 2
+    },
+    {
+      "metric": "strain",
+      "value": 4500.0,
+      "severity": "alarm",
+      "threshold": 3500,
+      "context": "Strain 4500.0 > 3500. High cumulative stress. Consider load reduction.",
+      "persistence_days": null,
+      "tier": 2
+    },
     {
       "metric": "durability",
       "value": 6.04,
@@ -42,8 +60,8 @@
     }
   ],
   "readiness_decision": {
-    "recommendation": "go",
-    "priority": 3,
+    "recommendation": "modify",
+    "priority": 2,
     "signals": {
       "hrv": {
         "status": "green",
@@ -64,21 +82,21 @@
       },
       "acwr": {
         "status": "green",
-        "value": 0.97
+        "value": 1.12
       },
       "ri": {
         "status": "green",
         "value": 0.94
       },
       "tsb": {
-        "status": "green",
-        "value": -7.0
+        "status": "red",
+        "value": -38.1
       }
     },
     "signal_summary": {
-      "green": 6,
+      "green": 5,
       "amber": 0,
-      "red": 0,
+      "red": 1,
       "unavailable": 0
     },
     "phase_context": {
@@ -88,8 +106,17 @@
       "modifier_applied": "build_loosened"
     },
     "race_week_defers": false,
-    "modification": null,
-    "reason": "P3 green light. 6 green, 0 amber (threshold 3), 0 red.",
+    "modification": {
+      "triggers": [
+        "tsb"
+      ],
+      "suggested_adjustments": {
+        "intensity": "preserve",
+        "volume": "reduce",
+        "cap_zone": null
+      }
+    },
+    "reason": "P2 signal count. 1 red (tsb), 0 amber ().",
     "alarm_refs": []
   },
   "history": {
@@ -102,8 +129,8 @@
   "summary": {
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
-    "total_duration_decimal_hours": 14.86,
-    "total_activities": 9,
+    "total_duration_decimal_hours": 17.3,
+    "total_activities": 15,
     "by_activity_type": {
       "Ride": {
         "duration_decimal_hours": 8.12,
@@ -112,10 +139,10 @@
         "distance_km": 187.3
       },
       "VirtualRide": {
-        "duration_decimal_hours": 6.53,
-        "count": 4,
-        "tss": 435,
-        "distance_km": 310.6
+        "duration_decimal_hours": 8.97,
+        "count": 10,
+        "tss": 656,
+        "distance_km": 377.1
       },
       "WeightTraining": {
         "duration_decimal_hours": 0.22,
@@ -127,11 +154,11 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 138.58,
-      "atl": 145.57,
-      "tsb": -6.99,
-      "ramp_rate": 6.49,
-      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
+      "ctl": 145.26,
+      "atl": 183.38,
+      "tsb": -38.12,
+      "ramp_rate": 7.83,
+      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
       "eftp": 327.3,
@@ -183,77 +210,77 @@
     "rhr_baseline_28d": 45.4,
     "latest_hrv": 56.0,
     "latest_rhr": 45,
-    "acwr": 0.97,
+    "acwr": 1.12,
     "acwr_interpretation": "optimal",
-    "monotony": 1.86,
-    "monotony_interpretation": "normal",
+    "monotony": 3.62,
+    "monotony_interpretation": "elevated",
     "primary_sport": "cycling",
-    "primary_sport_monotony": 1.86,
-    "primary_sport_tss_7d": 1022.0,
-    "effective_monotony": 1.86,
+    "primary_sport_monotony": 3.62,
+    "primary_sport_tss_7d": 1243.0,
+    "effective_monotony": 3.62,
     "multi_sport_detected": false,
-    "strain": 1901.0,
-    "stress_tolerance": 10.2,
-    "load_recovery_ratio": 10.9,
-    "tss_7d_total": 1022.0,
-    "tss_28d_total": 4224.0,
+    "strain": 4500.0,
+    "stress_tolerance": 12.4,
+    "load_recovery_ratio": 13.2,
+    "tss_7d_total": 1243.0,
+    "tss_28d_total": 4445.0,
     "zone_distribution_7d": {
-      "z1_hours": 3.19,
-      "z2_hours": 1.85,
-      "z3_hours": 5.8,
-      "z4_plus_hours": 3.81,
-      "total_hours": 14.65,
+      "z1_hours": 3.47,
+      "z2_hours": 2.06,
+      "z3_hours": 5.82,
+      "z4_plus_hours": 5.74,
+      "total_hours": 17.09,
       "zone_basis": "power"
     },
-    "grey_zone_percentage": 39.6,
+    "grey_zone_percentage": 34.0,
     "grey_zone_note": "Gray Zone % (Z3/tempo) - minimize in polarized training",
-    "quality_intensity_percentage": 26.0,
+    "quality_intensity_percentage": 33.6,
     "quality_intensity_note": "Quality Intensity % (Z4+/threshold+) - target ~20% in polarized training",
-    "polarisation_index": 0.34,
+    "polarisation_index": 0.32,
     "polarisation_note": "Easy time (Z1+Z2) / Total - target ~80% in polarized training",
-    "hard_days_this_week": 6,
+    "hard_days_this_week": 7,
     "hard_days_note": "Power ladder: z3+ >= 30min, z4+ >= 10min, z5+ >= 5min, z6+ >= 2min, z7 >= 1min. HR fallback (when no power): z4+ >= 10min, z5+ >= 5min. Per Seiler 3-zone model + Foster. HR-based days flagged with intensity_basis: hr",
     "seiler_tid_7d": {
-      "z1_seconds": 18151,
-      "z2_seconds": 20867,
-      "z3_seconds": 13733,
-      "z1_pct": 34.4,
-      "z2_pct": 39.6,
-      "z3_pct": 26.0,
+      "z1_seconds": 19931,
+      "z2_seconds": 20940,
+      "z3_seconds": 20669,
+      "z1_pct": 32.4,
+      "z2_pct": 34.0,
+      "z3_pct": 33.6,
       "polarization_index": null,
       "classification": "Threshold",
       "zone_basis": "power"
     },
     "seiler_tid_7d_primary": {
-      "z1_seconds": 18151,
-      "z2_seconds": 20867,
-      "z3_seconds": 13733,
-      "z1_pct": 34.4,
-      "z2_pct": 39.6,
-      "z3_pct": 26.0,
+      "z1_seconds": 19931,
+      "z2_seconds": 20940,
+      "z3_seconds": 20669,
+      "z1_pct": 32.4,
+      "z2_pct": 34.0,
+      "z3_pct": 33.6,
       "polarization_index": null,
       "classification": "Threshold",
       "zone_basis": "power",
       "sport": "cycling"
     },
     "seiler_tid_28d": {
-      "z1_seconds": 91540,
-      "z2_seconds": 78935,
-      "z3_seconds": 56814,
-      "z1_pct": 40.3,
-      "z2_pct": 34.7,
-      "z3_pct": 25.0,
+      "z1_seconds": 93320,
+      "z2_seconds": 79008,
+      "z3_seconds": 63750,
+      "z1_pct": 39.5,
+      "z2_pct": 33.5,
+      "z3_pct": 27.0,
       "polarization_index": null,
       "classification": "Pyramidal",
       "zone_basis": "power"
     },
     "seiler_tid_28d_primary": {
-      "z1_seconds": 91515,
-      "z2_seconds": 78880,
-      "z3_seconds": 54353,
-      "z1_pct": 40.7,
-      "z2_pct": 35.1,
-      "z3_pct": 24.2,
+      "z1_seconds": 93295,
+      "z2_seconds": 78953,
+      "z3_seconds": 61289,
+      "z1_pct": 39.9,
+      "z2_pct": 33.8,
+      "z3_pct": 26.2,
       "polarization_index": null,
       "classification": "Pyramidal",
       "zone_basis": "power",
@@ -271,11 +298,11 @@
         "note": "Steady-state power sessions only (VI <= 1.05, VI > 0, >= 90min, power data). Negative decoupling = strong durability. Trend compares 7d vs 28d mean (+/-1% = stable)."
       },
       "efficiency_factor": {
-        "mean_ef_7d": 1.86,
-        "mean_ef_28d": 1.84,
-        "qualifying_sessions_7d": 2,
-        "qualifying_sessions_28d": 9,
-        "trend": "stable",
+        "mean_ef_7d": 1.95,
+        "mean_ef_28d": 1.87,
+        "qualifying_sessions_7d": 3,
+        "qualifying_sessions_28d": 10,
+        "trend": "improving",
         "note": "Steady-state cycling sessions only (VI <= 1.05, VI > 0, >= 20min, power+HR data). Rising EF = improving aerobic efficiency. Compare like-for-like sessions only \u2014 EF varies with intensity. Trend compares 7d vs 28d mean (+/-0.03 = stable)."
       },
       "hrrc": {
@@ -296,11 +323,11 @@
         "note": "Compares 7d vs 28d Seiler TID to detect distribution shifts. pi_delta positive = more polarized acutely."
       }
     },
-    "consistency_index": 0.5,
+    "consistency_index": 1.0,
     "consistency_details": {
       "planned_days": 2,
-      "completed_days": 6,
-      "matched_days": 1,
+      "completed_days": 7,
+      "matched_days": 2,
       "planned_dates": [
         "2026-12-25",
         "2026-12-31"
@@ -311,7 +338,8 @@
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
-        "2026-12-30"
+        "2026-12-30",
+        "2026-12-31"
       ]
     },
     "phase_detection": {
@@ -364,12 +392,12 @@
     "p_max": 1226,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-31T14:51:01.303856",
+    "calculation_timestamp": "2026-12-31T21:15:46.491130",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
-      "activities_7d": 9,
-      "activities_28d": 35,
+      "activities_7d": 15,
+      "activities_28d": 41,
       "planned_workouts_7d": 3,
       "ftp_history_days": {
         "indoor": 0,
@@ -378,6 +406,321 @@
     }
   },
   "recent_activities": [
+    {
+      "id": "i230556355",
+      "date": "2026-12-31T19:42:37",
+      "type": "VirtualRide",
+      "name": "ROUVY - Tre Cime di Lavaredo | Italy",
+      "duration_hours": 0.04,
+      "distance_km": 0.97,
+      "tss": 1,
+      "intensity_factor": 37.142857,
+      "avg_power": 85,
+      "normalized_power": 117,
+      "avg_hr": null,
+      "max_hr": null,
+      "avg_cadence": 79.31707,
+      "avg_speed": 20.6,
+      "max_speed": 42.8,
+      "avg_pace": null,
+      "avg_temp": null,
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "work_kj": 15.5,
+      "calories": 15,
+      "carbs_used": 34,
+      "carbs_ingested": null,
+      "variability_index": 1.3764706,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": 14.0,
+      "feel": null,
+      "rpe": null,
+      "zone_distribution": {
+        "power_zones": {
+          "z1_time": 135,
+          "z2_time": 27,
+          "z3_time": 0,
+          "z4_time": 0,
+          "z5_time": 0,
+          "z6_time": 0,
+          "z7_time": 0
+        }
+      },
+      "has_intervals": false
+    },
+    {
+      "id": "i230529628",
+      "date": "2026-12-31T18:11:53",
+      "type": "VirtualRide",
+      "name": "ROUVY - e poi il secondo, bene non benissimo (pc solo per app rulli mai avuto problemi...)",
+      "duration_hours": 0.18,
+      "distance_km": 4.08,
+      "tss": 20,
+      "intensity_factor": 106.349205,
+      "avg_power": 302,
+      "normalized_power": 335,
+      "avg_hr": 138,
+      "max_hr": 167,
+      "avg_cadence": 73.18347,
+      "avg_speed": 23.1,
+      "max_speed": 35.9,
+      "avg_pace": null,
+      "avg_temp": null,
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "work_kj": 193.3,
+      "calories": 183,
+      "carbs_used": 13,
+      "carbs_ingested": null,
+      "variability_index": 1.1092715,
+      "decoupling": -16.545391,
+      "efficiency_factor": 2.4275362,
+      "hrrc": null,
+      "elevation_m": 246.3999,
+      "feel": null,
+      "rpe": null,
+      "zone_distribution": {
+        "hr_zones": {
+          "z1_time": 252,
+          "z2_time": 171,
+          "z3_time": 75,
+          "z4_time": 136,
+          "z5_time": 0,
+          "z6_time": 0,
+          "z7_time": 0
+        },
+        "power_zones": {
+          "z1_time": 104,
+          "z2_time": 31,
+          "z3_time": 17,
+          "z4_time": 104,
+          "z5_time": 207,
+          "z6_time": 171,
+          "z7_time": 0
+        }
+      },
+      "has_intervals": true
+    },
+    {
+      "id": "i230525350",
+      "date": "2026-12-31T18:08:32",
+      "type": "VirtualRide",
+      "name": "ROUVY - Nuwara Eliya to Walapane - Tea Plantations downhill | Sri Lanka",
+      "duration_hours": 0.03,
+      "distance_km": 1.18,
+      "tss": 1,
+      "intensity_factor": 51.746033,
+      "avg_power": 112,
+      "normalized_power": 163,
+      "avg_hr": 111,
+      "max_hr": 126,
+      "avg_cadence": 82.30189,
+      "avg_speed": 40.4,
+      "max_speed": 60.1,
+      "avg_pace": null,
+      "avg_temp": null,
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "work_kj": 11.7,
+      "calories": 11,
+      "carbs_used": 50,
+      "carbs_ingested": null,
+      "variability_index": 1.4553572,
+      "decoupling": 99.671265,
+      "efficiency_factor": 1.4684684,
+      "hrrc": null,
+      "elevation_m": 8.200073,
+      "feel": null,
+      "rpe": null,
+      "zone_distribution": {
+        "hr_zones": {
+          "z1_time": 105,
+          "z2_time": 0,
+          "z3_time": 0,
+          "z4_time": 0,
+          "z5_time": 0,
+          "z6_time": 0,
+          "z7_time": 0
+        },
+        "power_zones": {
+          "z1_time": 56,
+          "z2_time": 24,
+          "z3_time": 19,
+          "z4_time": 6,
+          "z5_time": 0,
+          "z6_time": 0,
+          "z7_time": 0
+        }
+      },
+      "has_intervals": false
+    },
+    {
+      "id": "i230521748",
+      "date": "2026-12-31T16:54:42",
+      "type": "VirtualRide",
+      "name": "ROUVY - 6+1 - 2026-12-31",
+      "duration_hours": 1.07,
+      "distance_km": 28.27,
+      "tss": 98,
+      "intensity_factor": 95.87302,
+      "avg_power": 292,
+      "normalized_power": 302,
+      "avg_hr": 142,
+      "max_hr": 158,
+      "avg_cadence": 83.64983,
+      "avg_speed": 26.4,
+      "max_speed": 57.1,
+      "avg_pace": null,
+      "avg_temp": null,
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "work_kj": 1128.1,
+      "calories": 1073,
+      "carbs_used": 151,
+      "carbs_ingested": null,
+      "variability_index": 1.0342466,
+      "decoupling": 2.300176,
+      "efficiency_factor": 2.1267605,
+      "hrrc": null,
+      "elevation_m": 1125.6001,
+      "feel": null,
+      "rpe": null,
+      "zone_distribution": {
+        "hr_zones": {
+          "z1_time": 756,
+          "z2_time": 2723,
+          "z3_time": 12,
+          "z4_time": 0,
+          "z5_time": 0,
+          "z6_time": 0,
+          "z7_time": 0
+        },
+        "power_zones": {
+          "z1_time": 292,
+          "z2_time": 324,
+          "z3_time": 16,
+          "z4_time": 3064,
+          "z5_time": 142,
+          "z6_time": 7,
+          "z7_time": 0
+        }
+      },
+      "has_intervals": true
+    },
+    {
+      "id": "i230521629",
+      "date": "2026-12-31T16:51:25",
+      "type": "VirtualRide",
+      "name": "ROUVY - fino al primo crash",
+      "duration_hours": 1.11,
+      "distance_km": 31.64,
+      "tss": 101,
+      "intensity_factor": 95.2381,
+      "avg_power": 282,
+      "normalized_power": 300,
+      "avg_hr": 139,
+      "max_hr": 158,
+      "avg_cadence": 83.369736,
+      "avg_speed": 28.5,
+      "max_speed": 37.1,
+      "avg_pace": null,
+      "avg_temp": null,
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "work_kj": 1146.6,
+      "calories": 2267,
+      "carbs_used": 164,
+      "carbs_ingested": null,
+      "variability_index": 1.0638298,
+      "decoupling": 2.1964264,
+      "efficiency_factor": 2.1582735,
+      "hrrc": null,
+      "elevation_m": 0.0,
+      "feel": null,
+      "rpe": null,
+      "zone_distribution": {
+        "hr_zones": {
+          "z1_time": 964,
+          "z2_time": 3027,
+          "z3_time": 12,
+          "z4_time": 0,
+          "z5_time": 0,
+          "z6_time": 0,
+          "z7_time": 0
+        },
+        "power_zones": {
+          "z1_time": 420,
+          "z2_time": 334,
+          "z3_time": 14,
+          "z4_time": 3079,
+          "z5_time": 149,
+          "z6_time": 7,
+          "z7_time": 0
+        }
+      },
+      "has_intervals": true
+    },
+    {
+      "id": "i230494858",
+      "date": "2026-12-31T16:49:25",
+      "type": "VirtualRide",
+      "name": "ROUVY - 6+1 - 2026-12-31",
+      "duration_hours": 0.01,
+      "distance_km": 0.37,
+      "tss": 0,
+      "intensity_factor": 50.15873,
+      "avg_power": 212,
+      "normalized_power": 158,
+      "avg_hr": 106,
+      "max_hr": 111,
+      "avg_cadence": 81.23077,
+      "avg_speed": 32.2,
+      "max_speed": 40.5,
+      "avg_pace": null,
+      "avg_temp": null,
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "work_kj": 8.5,
+      "calories": 8,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": 0.745283,
+      "decoupling": null,
+      "efficiency_factor": 1.490566,
+      "hrrc": null,
+      "elevation_m": 0.0,
+      "feel": null,
+      "rpe": null,
+      "zone_distribution": {
+        "hr_zones": {
+          "z1_time": 40,
+          "z2_time": 0,
+          "z3_time": 0,
+          "z4_time": 0,
+          "z5_time": 0,
+          "z6_time": 0,
+          "z7_time": 0
+        },
+        "power_zones": {
+          "z1_time": 1,
+          "z2_time": 32,
+          "z3_time": 7,
+          "z4_time": 0,
+          "z5_time": 0,
+          "z6_time": 0,
+          "z7_time": 0
+        }
+      },
+      "has_intervals": false
+    },
     {
       "id": "i230029962",
       "date": "2026-12-30T14:28:58",
@@ -1083,10 +1426,10 @@
     "bail_no_match": 5
   },
   "weekly_summary": {
-    "total_training_hours": 14.86,
-    "total_training_formatted": "14h51m",
-    "total_tss": 1022,
-    "activities_count": 9,
+    "total_training_hours": 17.3,
+    "total_training_formatted": "17h18m",
+    "total_tss": 1243,
+    "activities_count": 15,
     "avg_hrv": 59.6,
     "avg_resting_hr": 45.0
   },
