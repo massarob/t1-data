@@ -16,7 +16,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-31T06:28:45.483402",
+    "last_updated": "2026-12-31T14:51:01.304514",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.83"
@@ -46,29 +46,29 @@
     "priority": 3,
     "signals": {
       "hrv": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 60.2,
-        "delta_pct": null
+        "status": "green",
+        "value": 56.0,
+        "baseline_7d": 59.6,
+        "delta_pct": -6.0
       },
       "rhr": {
-        "status": "amber",
-        "value": 49,
-        "baseline_7d": 45.6,
-        "delta_bpm": 3.4
+        "status": "green",
+        "value": 45,
+        "baseline_7d": 45,
+        "delta_bpm": 0
       },
       "sleep": {
-        "status": "unavailable",
-        "hours": null,
-        "quality": null
+        "status": "green",
+        "hours": 8.35,
+        "quality": 2
       },
       "acwr": {
         "status": "green",
         "value": 0.97
       },
       "ri": {
-        "status": "unavailable",
-        "value": null
+        "status": "green",
+        "value": 0.94
       },
       "tsb": {
         "status": "green",
@@ -76,10 +76,10 @@
       }
     },
     "signal_summary": {
-      "green": 2,
-      "amber": 1,
+      "green": 6,
+      "amber": 0,
       "red": 0,
-      "unavailable": 3
+      "unavailable": 0
     },
     "phase_context": {
       "phase": "Build",
@@ -89,7 +89,7 @@
     },
     "race_week_defers": false,
     "modification": null,
-    "reason": "P3 green light. 2 green, 1 amber (threshold 3), 0 red.",
+    "reason": "P3 green light. 6 green, 0 amber (threshold 3), 0 red.",
     "alarm_refs": []
   },
   "history": {
@@ -168,21 +168,21 @@
     },
     "current_metrics": {
       "weight_kg": 65.0,
-      "resting_hr": 49,
-      "hrv": null,
-      "sleep_quality": null,
-      "sleep_hours": null,
-      "sleep_formatted": null
+      "resting_hr": 45,
+      "hrv": 56.0,
+      "sleep_quality": 2,
+      "sleep_hours": 8.35,
+      "sleep_formatted": "8h21m"
     }
   },
   "derived_metrics": {
-    "recovery_index": null,
-    "hrv_baseline_7d": 60.2,
-    "rhr_baseline_7d": 45.6,
-    "hrv_baseline_28d": 58.8,
-    "rhr_baseline_28d": 45.6,
-    "latest_hrv": null,
-    "latest_rhr": 49,
+    "recovery_index": 0.94,
+    "hrv_baseline_7d": 59.6,
+    "rhr_baseline_7d": 45,
+    "hrv_baseline_28d": 58.7,
+    "rhr_baseline_28d": 45.4,
+    "latest_hrv": 56.0,
+    "latest_rhr": 45,
     "acwr": 0.97,
     "acwr_interpretation": "optimal",
     "monotony": 1.86,
@@ -194,7 +194,7 @@
     "multi_sport_detected": false,
     "strain": 1901.0,
     "stress_tolerance": 10.2,
-    "load_recovery_ratio": null,
+    "load_recovery_ratio": 10.9,
     "tss_7d_total": 1022.0,
     "tss_28d_total": 4224.0,
     "zone_distribution_7d": {
@@ -364,13 +364,13 @@
     "p_max": 1226,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-31T06:28:45.482634",
+    "calculation_timestamp": "2026-12-31T14:51:01.303856",
     "data_quality": {
-      "hrv_data_points": 6,
+      "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 9,
       "activities_28d": 35,
-      "planned_workouts_7d": 2,
+      "planned_workouts_7d": 3,
       "ftp_history_days": {
         "indoor": 0,
         "outdoor": 302
@@ -928,21 +928,32 @@
     {
       "date": "2026-12-31",
       "weight_kg": null,
-      "resting_hr": 49,
-      "hrv_rmssd": null,
+      "resting_hr": 45,
+      "hrv_rmssd": 56.0,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
+      "sleep_hours": 8.35,
+      "sleep_formatted": "8h21m",
+      "sleep_quality": 2,
+      "sleep_score": 83.0,
       "mental_energy": null,
       "fatigue": null,
       "soreness": null,
-      "avg_sleeping_hr": null,
+      "avg_sleeping_hr": 49.0,
       "vo2max": null
     }
   ],
   "planned_workouts": [
+    {
+      "id": 175509462,
+      "date": "2026-12-31",
+      "name": "Sprint 8\u00d715 s",
+      "type": "WORKOUT",
+      "planned_tss": 63,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": "5m @173W | 5m @204W | 7\u00d715s @702W / 4m rec | 15s @702W | 15m @182W | 5m @157W",
+      "description": "Dopo 10 minuti di riscaldamento, otto sprint da 15 secondi a 702 W (223% dei 315 W di soglia), poi 15 minuti facili a 183 W (58%) e 5 minuti di defaticamento.\n\n* Warm-up 5m 55%\n* Warm-up 5m 65%\n\n7x\n* Sprint 15s 223% 110rpm\n* Recover 4m 68%\n\n* Sprint 15s 223% 110rpm\n* Endurance 15m 58%\n* Cool-down 5m 50%\n\nhttps://app.loadlab.cc/athlete/plan/events/15673"
+    },
     {
       "id": 176023855,
       "date": "2026-12-31",
@@ -953,17 +964,6 @@
       "duration_formatted": "2h",
       "workout_summary": "15m @181W | 12\u00d76m @292W / 1m rec | 6m @292W | 15m @150W",
       "description": "- 15m ramp 40-75%\n\n12x\n- 6m 93%\n- 1m 50%\n\n- 6m 93%\n- 15m ramp 55-40%"
-    },
-    {
-      "id": 175509462,
-      "date": "2027-01-01",
-      "name": "Sprints 8\u00d715 s",
-      "type": "WORKOUT",
-      "planned_tss": 63,
-      "duration_hours": 1.0,
-      "duration_formatted": "1h",
-      "workout_summary": "5m @173W | 5m @204W | 7\u00d715s @702W / 4m rec | 15s @702W | 15m @182W | 5m @157W",
-      "description": "Warm-up 10 min\nSprints: 8\u00d715 s at 223%\n15 min easy at 58%\nCool-down 5 min\n\n* Warm-up 5m 55%\n* Warm-up 5m 65%\n\n7x\n* Sprint 15s 223% 110rpm\n* Recover 4m 68%\n\n* Sprint 15s 223% 110rpm\n* Endurance 15m 58%\n* Cool-down 5m 50%\n\nhttps://app.loadlab.cc/athlete/plan/events/15673"
     },
     {
       "id": 175507854,
@@ -1087,8 +1087,8 @@
     "total_training_formatted": "14h51m",
     "total_tss": 1022,
     "activities_count": 9,
-    "avg_hrv": 60.2,
-    "avg_resting_hr": 45.6
+    "avg_hrv": 59.6,
+    "avg_resting_hr": 45.0
   },
   "race_calendar": {
     "next_race": null,
